@@ -27,52 +27,18 @@ let students = [
 
 // ============================================
 // 2. ADD STUDENT
-// ============================================
-
-function addStudent(id, name, age, grade) {
-    try {
-        // Check for duplicate ID
-        let existingStudent = students.find(student => student.id === id);
-
-        if (existingStudent) {
-            throw new Error("Student ID already exists!");
-        }
-
-        // Validate student information
-        if (!Number.isInteger(id) || id <= 0) {
-            throw new Error("Invalid student ID!");
-        }
-
-        if (typeof name !== "string" || name.trim() === "") {
-            throw new Error("Student name cannot be empty!");
-        }
-
-        if (!Number.isInteger(age) || age <= 0) {
-            throw new Error("Invalid student age!");
-        }
-
-        if (typeof grade !== "number" || grade < 0 || grade > 100) {
-            throw new Error("Grade must be between 0 and 100!");
-        }
-
-        // Create new student
-        let newStudent = {
-            id: id,
-            name: name,
-            age: age,
-            grade: grade
-        };
-
-        students.push(newStudent);
-
-        console.log("Student added successfully!");
-
-    } catch (error) {
-        console.log("Error:", error.message);
+function nomalrizename(value){
+    if (value === null || typeof value === 'undefinded'){
+        return "unknown";
     }
+    if (typeof value !== "string"){
+        return "unknown";
+    }
+    if ( value.trim() === ""){
+        return "unknown";
+    }
+    return value.trim();
 }
-
-// ============================================
 // 3. DISPLAY ALL STUDENTS
 // ============================================
 

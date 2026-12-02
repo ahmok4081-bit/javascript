@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/ahmok4081-bit/javascript#readme",
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
   }
 }
