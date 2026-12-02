@@ -60,3 +60,4 @@ function styleAndCelebrate(color, background, fontSize, txt, reason) {
 // Call styleAndCelebrate with appropriate arguments
 // WRITE YOUR CODE HERE
 styleAndCelebrate("blue", "yellow", "30px", "Congratulations!", "birthday");
+//
