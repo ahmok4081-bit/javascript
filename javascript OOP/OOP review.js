@@ -1,16 +1,19 @@
 class Animal {
-    constructor(name, color) {
+    constructor(name, energy) {
         this.name = name;
-        this.color = color;
-    }
-
-    eat() {
-        console.log(`${this.name} is eating.`);
+        this.energy = energy;
     }
 }
 
-const dog = new Animal("Buddy", "Brown");
-const cat = new Animal("Milo", "White");
+class Cat extends Animal {
+    constructor(name, energy, color) {
+        super(name, energy);
+        this.color = color;
+    }
+}
 
-dog.eat(); // Buddy is eating.
-cat.eat(); // Milo is eating.
+const cat1 = new Cat("Milo", 100, "White");
+
+console.log(cat1.name);   // Milo
+console.log(cat1.energy); // 100
+console.log(cat1.color);  // White
