@@ -31,20 +31,20 @@ class Train {
         console.log(proto);
     }
 }
-// class HighSpeedTrain{
-//     constructor(passengers, highSpeedOn, color, lightsOn){
-//         super(color, lightsOn);
-//         this.passengers = passengers;
-//         this.highSpeedOn = highSpeedOn;
-//     }
-//     toggleHighSpeed() {
-//         this.highSpeedOn = !this.highSpeedOn;
-//         console.log('High speed status:', this.highSpeedOn);
-//     }
-// }
-// var train = new Train('red', false)
-// train4.toggleLights(); // undefined
-// train4.lightsStatus(); // Lights on? true
-// train4.getSelf(); // Train {color: 'red', lightsOn: true}
-// train4.getPrototype(); // {constructor: f, toggleLights: f, lightsStatus: f, getSelf: f, getPrototype: f}
-// /////
+class HighSpeedTrain extends Train{
+    constructor(passengers, highSpeedOn, color, lightsOn){
+        super(color, lightsOn);
+        this.passengers = passengers;
+        this.highSpeedOn = highSpeedOn;
+    }
+    toggleHighSpeed() {
+        this.highSpeedOn = !this.highSpeedOn;
+        console.log('High speed status:', this.highSpeedOn);
+    }
+}
+var train = new Train('red', false)
+train4.toggleLights(); // undefined
+train4.lightsStatus(); // Lights on? true
+train4.getSelf(); // Train {color: 'red', lightsOn: true}
+train4.getPrototype(); // {constructor: f, toggleLights: f, lightsStatus: f, getSelf: f, getPrototype: f}
+/////
