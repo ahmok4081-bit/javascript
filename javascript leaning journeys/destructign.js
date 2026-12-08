@@ -1,20 +1,12 @@
-// const colors = ['red', 'green', 'blue'];
-// const [firstColor, secondColor, thirdColor] = colors;
-
-// console.log(firstColor);  // red
-// console.log(secondColor); // green
-// console.log(thirdColor);  // blue
-// const numbers = [10, 20, 30, 40, 50];
-
-// const [a, b, c] = numbers;
-
-// console.log(a); // 10
-// console.log(b); // 20
-// console.log(c); // 30
-// let a = 10;
-let b = 20;
-
-[a, b] = [b, a];
-
-console.log(a); // 20
-console.log(b); // 10
+const products = [
+    ["Laptop", 1000],
+    ["Phone", 500],
+    ["Tablet", 700]
+];
+// Destructure the second product's name and price from the array
+const [, [secondProductName, secondProductPrice]] = products;
+for (const [key, value] of secondProductName) {
+    console.log(`${key}: ${value}`);
+}
+console.log(`Second product: ${secondProductName}`);
+console.log(`Second product price: ${secondProductPrice}`);
