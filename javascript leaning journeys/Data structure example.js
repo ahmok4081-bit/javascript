@@ -1,13 +1,12 @@
-function showItinerary(place1, place2, place3) {
-    console.log("Visit " + place1);
-    console.log("Visit " + place2);
-    console.log("Finish with a visit to " + place3);
-}
-
-let top3 = [
+const top7 = [
     "Colosseum",
+    "Roman Forum",
+    "Vatican",
     "Trevi Fountain",
-    "Vatican City"
+    "Pantheon",
+    "Piazza Venezia",
+    "Palatine Hill"
 ];
 
-showItinerary(...top3);
+const [first, second, third, ...secondVisit] = top7;
+console.log(secondVisit);
