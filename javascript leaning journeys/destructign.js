@@ -11,9 +11,10 @@
 // console.log(a); // 10
 // console.log(b); // 20
 // console.log(c); // 30
-const numbers = [10, 20, 30, 40, 50];
+// let a = 10;
+let b = 20;
 
-const [first, , third] = numbers;
+[a, b] = [b, a];
 
-console.log(first); // 10
-console.log(third); // 30
+console.log(a); // 20
+console.log(b); // 10
