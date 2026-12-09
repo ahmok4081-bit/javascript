@@ -1,9 +1,6 @@
-const user = {
-    name: "John",
-    age: 20
-};
+const jsonData = '{"name":"John","age":20}';
 
-const jsonData = JSON.stringify(user);
+const user = JSON.parse(jsonData);
 
-console.log(jsonData);
-// '{"name":"John","age":20}'
+console.log(user.name);
+// John
