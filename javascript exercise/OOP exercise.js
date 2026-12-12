@@ -1,59 +1,37 @@
-////////// Exercise 1 /////////////
-class Animal {
-    constructor(name, age) {
-        this.name = name;
+// Task 1: Code a Person class
+class Person {
+    constructor(names, age, energy) {
+        this.names = names;
         this.age = age;
+        this.energy = energy;
     }
-
-    introduce() {
-        return `My name is ${this.name} and I am ${this.age}`;
+    sleep() {
+        this.energy += 10;
     }
-
-    makeSound() {
-        return "Some generic animal sound";
+    dosomethingFun() {
+        this.energy -= 10;
     }
+        
 }
 
-const myAnimal = new Animal("sakada", 4);
-console.log(myAnimal.makeSound());
-
-//////// Exercise 2 ///////////////
-class Dog extends Animal {
-    constructor(name, age) {
-        super(name, age);
+// Task 2: Code a Worker class
+class Worker extends Person {
+    constructor(xp, hourlyWage) {
+        this.xp = xp;
+        this.hourlyWage = hourlyWage;
+    }
+    goToWork() {
+        this.xp += 10
+    }
+    const intern = new Worker()
     }
 
-    makeSound() {
-        return "Woof! Woof!";
-    }
 }
 
-class Cat extends Animal {
-    constructor(names, age) {
-        super(names, age);
-    }
-
-    aboutmycat() {
-        return `my cat name is ${this.name} my age cat is ${this.age}`;
-    }
-
-    makeSound() {
-        return "Meow! Meow!";
-    }
+// Task 3: Code an intern object, run methods
+function intern() {
 }
 
-const myCat = new Cat("Mai", 3);
-const myDog = new Dog("Free", 0.8);
-console.log(myCat.makeSound());
-console.log(myDog.introduce());
-
-/////////// Exercise 3 ////////////
-const animals = [
-    new Dog("Buddy", 3),
-    new Cat("Kitty", 2),
-    new Animal("Unknown", 5)
-];
-
-for (const animal of animals) {
-    console.log(animal.makeSound());
+// Task 4: Code a manager object, methods
+function manager() {
 }
